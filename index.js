@@ -18,7 +18,9 @@ app.get('/', async (req, res) => {
 });
 
 app.get('/cotacao', (req, res) => {
-  const { cotacao, quantidade } = req.query;
+  const cotacao = convert.parseValor(req.query.cotacao);
+  const quantidade = convert.parseValor(req.query.quantidade);
+
   if (cotacao && quantidade) {
     const conversao = convert.convert(cotacao, quantidade);
     res.render('cotacao', {
@@ -34,10 +36,6 @@ app.get('/cotacao', (req, res) => {
   }
 });
 
-app.listen(5000, err => {
-  if (err) {
-    console.log('Não está online');
-  } else {
-    console.log('Está online');
-  }
-});
+const port = process.env.PORT || 5000;
+
+app.listen(port, () => console.log(`Servidor online na porta ${port}`));

@@ -1,37 +1,29 @@
-# ConvertMyMoney - Fullstack Master :rocket:
-[![HitCount](https://hits.dwyl.com/phprograming/palpite-box.svg)](https://hits.dwyl.com/phprograming/palpite-box)
+# Convert My Money
 
-Este projeto foi construído durante a primeira semana no curso Fullstack Master da [DevPleno](https://devpleno.com). Uma versão online deste projeto pode ser encontrada em: [ConvertMyMoney](https://convertmymoney-virid.vercel.app/).
+Conversor de dólar para real com a cotação oficial (PTAX) do Banco Central.
 
-### Pré-requisitos:
+## Funcionalidades
 
-Você precisa do NodeJS e do NPM instalado em sua máquina.
+- Busca a cotação de venda na API aberta do Banco Central
+- Em fins de semana e feriados, usa o último dia útil com cotação
+- Aceita ponto ou vírgula e rejeita valores inválidos
 
-``` JavaScript
+## Tecnologias
+
+Node.js · Express · EJS · Axios · Jest
+
+## Como executar
+
+```bash
+git clone https://github.com/phprograming/convert-my-money.git
+cd convert-my-money
 npm install
-npm run dev
+npm start      # http://localhost:5000
+npm test
 ```
 
-## Colocando em produção:
+## Sobre
 
-Este projeto pode ser colocado em produção utilizando o Vercel. 
+Projeto de estudo feito no curso Fullstack Master, do [DevPleno](https://devpleno.com), de Tulio Faria.
 
-## Construído com:
-
-* [ExpressJS](https://expressjs.com/pt-br/) - Framework web rápido, flexível e minimalista para Node.js.
-
-## Author:
-
-* **Tulio Faria** - [LinkedIn](https://www.linkedin.com/in/tuliofaria/)
-
-## Reproduzido por:
-
-* **Paulo Henrique Barbosa Santos** - [LinkedIn](https://www.linkedin.com/in/paulo-henrique-barbosa/)
-
-## Licença
-
-Este projeto é licenciado sobre a licença MIT - veja [LICENSE.md](LICENSE.md) para mais informações.
-
-## Acknowledgments
-
-* Este projeto foi construído durante a primeira semana do curso Fullstack Master do [DevPleno](https://devpleno.com).
+Desenvolvido por **Paulo Henrique Barbosa Santos** · [LinkedIn](https://www.linkedin.com/in/paulo-henrique-barbosa/) · [GitHub](https://github.com/phprograming)
