@@ -5,6 +5,7 @@ const path = require('path');
 const convert = require('./lib/convert');
 const apiBCB = require('./lib/api.bcb');
 
+app.engine('ejs', require('ejs').renderFile);
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 app.use(express.static(path.join(__dirname, 'public')));
@@ -38,4 +39,9 @@ app.get('/cotacao', (req, res) => {
 
 const port = process.env.PORT || 5000;
 
-app.listen(port, () => console.log(`Servidor online na porta ${port}`));
+// Na Vercel, o arquivo é importado como função e não abre porta.
+if (require.main === module) {
+  app.listen(port, () => console.log(`Servidor online na porta ${port}`));
+}
+
+module.exports = app;

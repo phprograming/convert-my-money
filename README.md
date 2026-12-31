@@ -10,7 +10,7 @@ Conversor de dólar para real com a cotação oficial (PTAX) do Banco Central.
 
 ## Tecnologias
 
-Node.js · Express · EJS · Axios · Jest
+Node.js 22 · Express 5 · EJS · Axios · Jest
 
 ## Como executar
 
